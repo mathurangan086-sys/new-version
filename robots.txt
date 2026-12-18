@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://REPLACE_WITH_EUT_DOMAIN/sitemap.xml

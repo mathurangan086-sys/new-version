@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Replace REPLACE_WITH_EUT_DOMAIN with the verified production domain before launch. -->
+  <url><loc>https://REPLACE_WITH_EUT_DOMAIN/</loc></url>
+  <url><loc>https://REPLACE_WITH_EUT_DOMAIN/about.html</loc></url>
+  <url><loc>https://REPLACE_WITH_EUT_DOMAIN/products.html</loc></url>
+  <url><loc>https://REPLACE_WITH_EUT_DOMAIN/custom-furniture.html</loc></url>
+  <url><loc>https://REPLACE_WITH_EUT_DOMAIN/services.html</loc></url>
+  <url><loc>https://REPLACE_WITH_EUT_DOMAIN/projects.html</loc></url>
+  <url><loc>https://REPLACE_WITH_EUT_DOMAIN/contact.html</loc></url>
+</urlset>
